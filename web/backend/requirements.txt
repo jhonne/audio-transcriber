@@ -1,0 +1,18 @@
+fastapi>=0.109.2
+uvicorn[standard]>=0.27.1
+python-multipart>=0.0.9
+sqlalchemy>=2.0.25
+pydantic>=2.9.0
+sse-starlette>=2.0.0
+pytest>=8.0.0
+httpx>=0.27.0
+python-dotenv>=1.0.0
+
+# Local LLM for text analysis
+ollama>=0.4.9
+
+# Transcription engine (provided by project-root .venv)
+# whisperx
+# torch
+# pyannote.audio
+# huggingface-hub

@@ -1,0 +1,87 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cache
+.cache/
+.huggingface/
+.qwen/
+
+# Test
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Output / transcrições geradas
+output/
+
+# Arquivos de áudio e vídeo
+*.m4a
+*.mp3
+*.wav
+*.mp4
+*.ogg
+*.flac
+*.aac
+
+# Modelos de ML
+*.pt
+*.bin
+*.safetensors
+*.gguf
+
+# GSD / planejamento local
+.planning/
+
+# Playwright MCP
+.playwright-mcp/
+
+# Local database
+transcript.db
+*.db
+
+# Env files com credenciais
+.env
+.env.*
+!.env.example
+
+# Uploads runtime
+web/backend/uploads/
+
+
+# Claude Code session data
+.claude/
+
+# Claude Code ctags index
+.claude/tags
+
+# SonarQube scanner output
+.scannerwork/
+transcript-home.png
+
+# Runtime data (uploads, outputs, database)
+data/

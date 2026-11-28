@@ -1,0 +1,31 @@
+# Configuração padrão para Audio Transcriber
+
+# Modelo Whisper: tiny, base, small, medium, large-v2
+model: "small"
+
+# Idioma da transcrição (auto para detecção automática)
+language: "pt"
+
+# Device: auto, cuda, cpu
+device: "auto"
+
+# Compute type: float16, int8, int8_float16
+compute_type: "int8_float16"
+
+# Batch size para processamento em GPU
+batch_size: 8
+
+# Diarização
+diarize: false
+min_speakers: null
+max_speakers: null
+
+# Output formats: srt, vtt, json, txt, csv
+output_formats:
+  - "txt"
+
+# Diretório de output (null = mesmo diretório do input)
+output_dir: null
+
+# LogLevel: DEBUG, INFO, WARNING, ERROR
+log_level: "INFO"
